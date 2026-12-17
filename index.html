@@ -77,6 +77,12 @@
 
   .stage .ph { margin: 0; aspect-ratio: 16/9; display: grid; place-content: center; text-align: center; color: var(--mustard); font-family: Oswald, sans-serif; font-size: 15px; line-height: 1.1; background: linear-gradient(160deg, #cfe2ee, #7fb0d6 60%, var(--royal)); }
   .stage .ph b { color: #fff; font-size: 34px; font-weight: 500; }
+  .stage .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .yt { display: inline-block; background: #e62117; color: #fff; text-decoration: none; border-radius: 999px; padding: 4px 14px; font-size: 13.5px; }
+  .contact { background: #fff; border-radius: 22px; padding: 26px 22px; text-align: center; box-shadow: 0 10px 34px rgba(20,80,180,.12); }
+  .contact p { text-align: left; }
+  .mail { display: inline-block; margin-top: 6px; background: var(--royal); color: #fff; text-decoration: none; border-radius: 999px; padding: 12px 28px; font-size: 16px; font-weight: 700; box-shadow: 0 4px 0 #0c3a85; }
+  .addr { margin: 12px 0 0; text-align: center !important; color: var(--muted); font-size: 14px; }
   footer { margin-top: 72px; padding: 40px 22px calc(40px + env(safe-area-inset-bottom)); text-align: center; background: var(--royal); color: #fff; }
   footer img { width: 88px; margin: 0 auto 8px; filter: brightness(0) invert(1); }
   footer small { opacity: .75; }
@@ -139,21 +145,38 @@
     <h2>これまでの本番</h2>
     <div class="stages">
       <article class="stage">
-        <img src="img/menme2026.jpg" alt="めんめの発表会2026" loading="lazy">
-        <div><h3>めんめの発表会 2026</h3><p>魔女の宅急便メドレー／もののけ姫 コレクション／となりのトトロメドレー</p></div>
+        <img src="img/menme2026.jpg" alt="めんめの発表会 2026" loading="lazy">
+        <div><h3>めんめの発表会 2026</h3><p>魔女の宅急便メドレー／もののけ姫 コレクション／となりのトトロメドレー</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=ap_gK8pK4_c" target="_blank" rel="noopener">▶ 残響の演奏</a><a class="yt" href="https://www.youtube.com/watch?v=V_00SwQTfd8" target="_blank" rel="noopener">▶ KIHEN の演奏</a></div></div>
       </article>
       <article class="stage">
-        <p class="ph">Takamatsu music<br><b>BlueFes 2026</b></p>
-        <div><h3>高松ミュージックブルーフェス 2026</h3><p>おじゃ魔女カーニバル／愛を感じて（ライオンキング）／虹／I Want You Back／青春の輝き／もののけ姫 コレクション／宝島</p></div>
+        <img src="img/bf2026.jpg" alt="高松ミュージックブルーフェス 2026" loading="lazy">
+        <div><h3>高松ミュージックブルーフェス 2026</h3><p>おじゃ魔女カーニバル／愛を感じて（ライオンキング）／虹／I Want You Back／青春の輝き／もののけ姫 コレクション／宝島</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=s70QzgadGv4" target="_blank" rel="noopener">▶ YouTube で見る</a></div></div>
       </article>
       <article class="stage">
-        <img src="img/bf2025.jpg" alt="ブルーフェス2025" loading="lazy">
-        <div><h3>高松ミュージックブルーフェス 2025</h3><p>銀河鉄道999／ケセラセラ／カヴァレリア・ルスティカーナ／パイレーツ・オブ・カリビアン／瀬戸の花嫁／にじ／ひこうき雲／ひまわりの約束／オー・シャンゼリゼ／虹</p></div>
+        <p class="ph">めんめの<br><b>発表会 2025</b></p>
+        <div><h3>めんめの発表会 2025</h3><p>もろびとこぞりて／崖の上のポニョ／青春の輝き／A Whole New World</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=EzogkIzxztE" target="_blank" rel="noopener">▶ YouTube で見る</a></div></div>
       </article>
       <article class="stage">
-        <img src="img/bf2024.jpg" alt="ブルーフェス2024" loading="lazy">
-        <div><h3>高松ミュージックブルーフェス 2024</h3><p>ハトと少年／Mera！／人生のメリーゴーランド／魔女の宅急便メドレー／Bye-Good-Bye／虹</p></div>
+        <img src="img/bf2025.jpg" alt="高松ミュージックブルーフェス 2025" loading="lazy">
+        <div><h3>高松ミュージックブルーフェス 2025</h3><p>銀河鉄道999／ケセラセラ／カヴァレリア・ルスティカーナ／パイレーツ・オブ・カリビアン／瀬戸の花嫁／にじ／ひこうき雲／ひまわりの約束／オー・シャンゼリゼ／虹</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=ds32r6ToNsU" target="_blank" rel="noopener">▶ YouTube で見る</a></div></div>
       </article>
+      <article class="stage">
+        <img src="img/bf2024.jpg" alt="高松ミュージックブルーフェス 2024" loading="lazy">
+        <div><h3>高松ミュージックブルーフェス 2024</h3><p>ハトと少年／Mela!／人生のメリーゴーランド／魔女の宅急便メドレー／Bye-Good-Bye／虹</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=eoiEKFccljY" target="_blank" rel="noopener">▶ YouTube で見る</a></div></div>
+      </article>
+      <article class="stage">
+        <p class="ph">Trumpet Trio<br><b>KIHEN 2018</b></p>
+        <div><h3>トランペット三重奏 KIHEN（2018）</h3><p>Somewhere over the rainbow／ひこうき雲／宇宙戦艦ヤマト</p><div class="links"><a class="yt" href="https://www.youtube.com/watch?v=B2NSJvSkttw" target="_blank" rel="noopener">▶ YouTube で見る</a></div></div>
+      </article>
+    </div>
+  </section>
+  <section id="contact">
+    <span class="label">CONTACT</span>
+    <h2>演奏のご依頼・お問い合わせ</h2>
+    <div class="contact">
+      <p>イベントやお祭り、施設での演奏など、お気軽にご相談ください。<br>日にち・場所・人数・ご希望の曲などを書いて、メールでお送りください。</p>
+      <a class="mail" id="mailBtn" href="#">✉ メールで問い合わせる</a>
+      <p class="addr" id="mailAddr"></p>
     </div>
   </section>
 </main>
@@ -163,5 +186,18 @@
   <small>© 残響 ZANKYO</small>
 </footer>
 
+<script>
+  // アドレスをページにそのまま書かず、開いたときに組み立てる（迷惑メール対策）
+  (function () {
+    var a = ['trumpet926', 'gmail.com'].join('@');
+    var subject = encodeURIComponent('【残響】演奏のご依頼・お問い合わせ');
+    var body = encodeURIComponent([
+      '残響 ご担当者さま', '',
+      '・お名前：', '・ご依頼の内容（イベント名など）：', '・日にち：', '・場所：', '・ご希望の曲や時間：', ''
+    ].join('\n'));
+    document.getElementById('mailBtn').href = 'mailto:' + a + '?subject=' + subject + '&body=' + body;
+    document.getElementById('mailAddr').textContent = a;
+  })();
+</script>
 </body>
 </html>
