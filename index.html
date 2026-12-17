@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>残響（ざんきょう）｜香川の管楽器アンサンブル</title>
+<meta name="description" content="トランペット三重奏 KIHEN から生まれた、香川・高松の管楽器アンサンブル「残響」。高松ミュージックブルーフェス 2027 に出演します。">
+<meta property="og:title" content="残響（ざんきょう）">
+<meta property="og:description" content="香川・高松の管楽器アンサンブル。高松ミュージックブルーフェス 2027 に出演します。">
+<meta property="og:image" content="https://trumpet926-bit.github.io/zankyo-hp/img/hero.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#E9F0F3">
+<link rel="icon" href="img/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700&family=Oswald:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --royal: #1450B4; --mustard: #E3B514; --ink: #1d2230; --sky: #E9F0F3; --cream: #FBF8F0; --muted: #5d6677;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font-family: "Zen Maru Gothic", system-ui, -apple-system, "Hiragino Sans", "Yu Gothic UI", sans-serif;
+    line-height: 1.9; font-weight: 500;
+  }
+  img { max-width: 100%; display: block; }
+
+  /* ---- いちばん上 ---- */
+  .hero { position: relative; min-height: min(92vh, 760px); min-height: min(92svh, 760px); display: flex; align-items: flex-end; overflow: hidden; color: #fff; }
+  .hero > img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 60%; }
+  .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,40,80,0) 35%, rgba(12,30,70,.72) 100%); }
+  .hero-in { position: relative; z-index: 1; width: 100%; max-width: 960px; margin: 0 auto; padding: 0 22px calc(40px + env(safe-area-inset-bottom)); }
+  .hero .logo { width: min(48vw, 240px); filter: brightness(0) invert(1) drop-shadow(0 4px 18px rgba(0,0,0,.35)); }
+  .hero .yomi { margin: 6px 0 0; letter-spacing: .5em; font-size: 13px; opacity: .9; }
+  .hero .catch { margin: 14px 0 0; font-size: clamp(17px, 4.6vw, 22px); font-weight: 700; text-shadow: 0 2px 12px rgba(0,0,0,.4); }
+
+  /* ---- 本文 ---- */
+  section { max-width: 760px; margin: 0 auto; padding: 64px 22px 8px; }
+  .label { display: inline-block; font-family: Oswald, sans-serif; letter-spacing: .25em; font-size: 13px; color: var(--royal); border-bottom: 3px solid var(--mustard); padding-bottom: 2px; }
+  h2 { margin: 10px 0 18px; font-size: clamp(22px, 5.6vw, 28px); line-height: 1.5; }
+  p { margin: 0 0 1em; }
+
+  /* イベント */
+  .event { position: relative; background: #fff; border-radius: 22px; padding: 28px 24px 24px; box-shadow: 0 10px 34px rgba(20,80,180,.12); overflow: hidden; }
+  .event::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 8px; background: linear-gradient(90deg, var(--royal), #5ea3d6 70%, var(--mustard)); }
+  .event .fes { font-family: Oswald, sans-serif; color: var(--royal); font-size: clamp(26px, 7.6vw, 40px); line-height: 1.15; margin: 4px 0 14px; letter-spacing: .02em; }
+  .event .fes small { display: block; font-size: .5em; color: var(--mustard); letter-spacing: .1em; }
+  .event dl { display: grid; grid-template-columns: 4.5em 1fr; gap: 6px 10px; margin: 0; }
+  .event dt { color: var(--muted); font-size: 14px; }
+  .event dd { margin: 0; }
+  .event .note { margin-top: 14px; font-size: 14px; color: var(--muted); background: var(--sky); border-radius: 12px; padding: 10px 14px; }
+  .star { position: absolute; right: -14px; top: 22px; width: 96px; height: 96px; display: grid; place-items: center; text-align: center; color: var(--ink); font-size: 13px; line-height: 1.3; font-weight: 700;
+    background: var(--mustard); clip-path: polygon(50% 0,61% 20%,82% 10%,80% 33%,100% 40%,85% 57%,96% 78%,72% 78%,65% 100%,50% 85%,35% 100%,28% 78%,4% 78%,15% 57%,0 40%,20% 33%,18% 10%,39% 20%); transform: rotate(10deg); }
+  .star b { display: block; font-size: 22px; font-family: Oswald, sans-serif; }
+
+  /* わたしたち */
+  .photo { border-radius: 18px; overflow: hidden; margin: 22px 0 8px; box-shadow: 0 8px 26px rgba(0,0,0,.1); }
+  .insts { display: flex; margin-top: 18px !important; flex-wrap: wrap; gap: 8px; margin: 8px 0 0; padding: 0; list-style: none; }
+  .insts li { background: #fff; border: 2px solid var(--royal); color: var(--royal); border-radius: 999px; padding: 2px 14px; font-size: 14px; }
+  .insts li.tp { background: var(--royal); color: #fff; }
+
+  /* あゆみ */
+  .timeline { list-style: none; margin: 0; padding: 0 0 0 22px; border-left: 3px solid var(--sky); }
+  .timeline li { position: relative; margin: 0 0 20px; }
+  .timeline li::before { content: ""; position: absolute; left: -31px; top: 9px; width: 14px; height: 14px; border-radius: 50%; background: var(--mustard); border: 3px solid var(--cream); }
+  .timeline .y { font-family: Oswald, sans-serif; color: var(--royal); font-size: 18px; }
+
+  /* これまでの本番 */
+  .stages { display: grid; gap: 18px; }
+  @media (min-width: 640px) { .stages { grid-template-columns: 1fr 1fr; } }
+  .stage { background: #fff; border-radius: 18px; overflow: hidden; box-shadow: 0 6px 20px rgba(0,0,0,.07); }
+  .stage img { aspect-ratio: 16/9; object-fit: cover; width: 100%; }
+  .stage div { padding: 14px 18px 16px; }
+  .stage h3 { margin: 0 0 4px; font-size: 16px; }
+  .stage p { margin: 0; font-size: 13.5px; color: var(--muted); line-height: 1.8; }
+
+  .stage .ph { margin: 0; aspect-ratio: 16/9; display: grid; place-content: center; text-align: center; color: var(--mustard); font-family: Oswald, sans-serif; font-size: 15px; line-height: 1.1; background: linear-gradient(160deg, #cfe2ee, #7fb0d6 60%, var(--royal)); }
+  .stage .ph b { color: #fff; font-size: 34px; font-weight: 500; }
+  footer { margin-top: 72px; padding: 40px 22px calc(40px + env(safe-area-inset-bottom)); text-align: center; background: var(--royal); color: #fff; }
+  footer img { width: 88px; margin: 0 auto 8px; filter: brightness(0) invert(1); }
+  footer small { opacity: .75; }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <img class="bg" src="img/hero.jpg" alt="残響のジャケットを着たメンバーが、瀬戸内海を見ている後ろ姿">
+  <div class="hero-in">
+    <img class="logo" src="img/logo.png" alt="残響">
+    <p class="yomi">ZANKYO</p>
+    <p class="catch">トランペット三重奏から生まれた、<br>香川・高松の管楽器アンサンブル</p>
+  </div>
+</header>
+
+<main>
+  <section id="event">
+    <span class="label">NEXT STAGE</span>
+    <h2>次の本番</h2>
+    <div class="event">
+      <div class="star"><span>出演<br>します<b>!</b></span></div>
+      <p class="fes"><small>Takamatsu music</small>BlueFes 2027</p>
+      <dl>
+        <dt>イベント</dt><dd>高松ミュージックブルーフェス 2027</dd>
+        <dt>日にち</dt><dd>2027年5月3日（月・祝）予定</dd>
+        <dt>場所</dt><dd>香川県高松市</dd>
+      </dl>
+      <p class="note">出演の日にち・時間・ステージは、決まりしだいここでお知らせします。<br>5月4日になる可能性もあります。</p>
+    </div>
+  </section>
+
+  <section id="about">
+    <span class="label">ABOUT</span>
+    <h2>残響について</h2>
+    <p>2016年ごろから活動してきたトランペット三重奏「KIHEN（キヘン）」がはじまりです。</p>
+    <p>そこにサックス、フルート、クラリネット、ファゴット、ユーフォニアム、トロンボーンの仲間が少しずつ加わり、2024年から「残響」として活動しています。</p>
+    <p>ジブリやディズニーの名曲から、J-POP、クラシックまで。聴いてくださる方の心に、音の「残響」が少しでも残るような演奏を目指しています。</p>
+    <!-- 顔のわかる集合写真は外しています（あとで付けるときは work/members.jpg を img/ に戻す） -->
+    <ul class="insts">
+      <li class="tp">トランペット</li><li>サックス</li><li>フルート</li><li>クラリネット</li><li>ファゴット</li><li>ユーフォニアム</li><li>トロンボーン</li>
+    </ul>
+  </section>
+
+  <section id="history">
+    <span class="label">HISTORY</span>
+    <h2>あゆみ</h2>
+    <ul class="timeline">
+      <li><span class="y">2016〜</span><br>トランペット三重奏「KIHEN」として活動スタート</li>
+      <li><span class="y">2017・2018</span><br>KIHEN として「めんめの発表会」に出演</li>
+      <li><span class="y">2024</span><br>仲間が増え「残響」として始動。高松ミュージックブルーフェスに初出演</li>
+      <li><span class="y">2025</span><br>ブルーフェス 2025、めんめの発表会 2025 に出演</li>
+      <li><span class="y">2026</span><br>ブルーフェス 2026、めんめの発表会 2026 に出演</li>
+      <li><span class="y">2027</span><br>ブルーフェス 2027 に出演予定</li>
+    </ul>
+  </section>
+
+  <section id="stages">
+    <span class="label">STAGES</span>
+    <h2>これまでの本番</h2>
+    <div class="stages">
+      <article class="stage">
+        <img src="img/menme2026.jpg" alt="めんめの発表会2026" loading="lazy">
+        <div><h3>めんめの発表会 2026</h3><p>魔女の宅急便メドレー／もののけ姫 コレクション／となりのトトロメドレー</p></div>
+      </article>
+      <article class="stage">
+        <p class="ph">Takamatsu music<br><b>BlueFes 2026</b></p>
+        <div><h3>高松ミュージックブルーフェス 2026</h3><p>おじゃ魔女カーニバル／愛を感じて（ライオンキング）／虹／I Want You Back／青春の輝き／もののけ姫 コレクション／宝島</p></div>
+      </article>
+      <article class="stage">
+        <img src="img/bf2025.jpg" alt="ブルーフェス2025" loading="lazy">
+        <div><h3>高松ミュージックブルーフェス 2025</h3><p>銀河鉄道999／ケセラセラ／カヴァレリア・ルスティカーナ／パイレーツ・オブ・カリビアン／瀬戸の花嫁／にじ／ひこうき雲／ひまわりの約束／オー・シャンゼリゼ／虹</p></div>
+      </article>
+      <article class="stage">
+        <img src="img/bf2024.jpg" alt="ブルーフェス2024" loading="lazy">
+        <div><h3>高松ミュージックブルーフェス 2024</h3><p>ハトと少年／Mera！／人生のメリーゴーランド／魔女の宅急便メドレー／Bye-Good-Bye／虹</p></div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <img src="img/logo.png" alt="残響">
+  <small>© 残響 ZANKYO</small>
+</footer>
+
+</body>
+</html>
